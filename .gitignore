@@ -1,0 +1,25 @@
+# Data, trained models and run outputs: rebuilt by the pipeline, far too large for git
+data/
+runs/
+*.pt
+*.npy
+*.npz
+*.parquet
+*.log
+
+# Written reports and their build files
+docs/
+
+# Scratch files
+acc*.txt
+
+# Python and tooling
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# macOS and Office
+.DS_Store
+._*
+~$*
